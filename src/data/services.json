@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Constitución de Sociedad",
+    "description": "Redacción de estatutos, inscripción en el Registro de Comercio o Empresa en un Día y obtención de RUT.",
+    "duration": 60,
+    "price": 150000,
+    "category": "Derecho Corporativo",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Modificación y Disolución de Empresas",
+    "description": "Actualización de socios, cambio de razón social, aumento de capital o término de giro ante el SII.",
+    "duration": 45,
+    "price": 130000,
+    "category": "Derecho Corporativo",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Contrato de Prestación de Servicios B2B",
+    "description": "Redacción de acuerdos comerciales entre empresas, incluyendo cláusulas de confidencialidad y propiedad intelectual.",
+    "duration": 45,
+    "price": 95000,
+    "category": "Derecho Corporativo",
+    "available": false
+  },
+  {
+    "id": 4,
+    "name": "Redacción de Contrato de Arriendo",
+    "description": "Elaboración de contrato de arrendamiento de bienes raíces con cláusulas de garantía y reajuste.",
+    "duration": 30,
+    "price": 80000,
+    "category": "Derecho Civil",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Tramitación de Posesión Efectiva",
+    "description": "Gestión completa para herencia intestada ante el Registro Civil, incluyendo inventario de bienes.",
+    "duration": 60,
+    "price": 250000,
+    "category": "Derecho Civil",
+    "available": true
+  }
+]
